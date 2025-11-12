@@ -1,0 +1,11 @@
+venv
+sample_data
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+*.egg-info
+*.DS_Store
